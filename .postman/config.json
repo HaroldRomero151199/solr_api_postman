@@ -1,0 +1,15 @@
+{
+  "workspace": {
+    "id": "e80d8e6f-65eb-4347-bdb8-f550e5746e80"
+  },
+  "entities": {
+    "environments": [],
+    "flows": [],
+    "globals": [],
+    "mocks": [],
+    "specs": [],
+    "collections": [
+      "..\\solr.postman_collection.json"
+    ]
+  }
+}
